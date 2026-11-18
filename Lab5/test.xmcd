@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<?validation-md5-digest 4b8be7715e56a6c82cda96b1010a9f42?>
+<?validation-md5-digest c7e93fca9c35df9607b7950c4af1fc74?>
 <worksheet version="3.0.3" xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ws="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" xmlns:u="http://schemas.mathsoft.com/units10" xmlns:p="http://schemas.mathsoft.com/provenance10">
 	<pointReleaseData/>
 	<metadata>
@@ -13,9 +13,9 @@
 			<revisedBy>ctt-admin</revisedBy>
 		</userData>
 		<identityInfo>
-			<revision>1</revision>
+			<revision>2</revision>
 			<documentID>F8043FBA-D9B8-41EB-9E37-E72E995952A3</documentID>
-			<versionID>3BC0F9DD-FEF1-4569-B05B-3C65979E254C</versionID>
+			<versionID>EE4B27BC-9BBF-41D0-840F-C763B531B9F5</versionID>
 			<parentVersionID>00000000-0000-0000-0000-000000000000</parentVersionID>
 			<branchID>00000000-0000-0000-0000-000000000000</branchID>
 		</identityInfo>
@@ -100,11 +100,11 @@
 		<region region-id="18" left="138" top="74.25" width="46.5" height="62.25" align-x="150" align-y="108" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594908" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594028" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -129,11 +129,11 @@
 		<region region-id="19" left="66" top="80.25" width="39.75" height="62.25" align-x="80.25" align-y="114" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594988" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594588" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -158,11 +158,11 @@
 		<region region-id="20" left="294" top="99" width="39" height="18.75" align-x="304.5" align-y="114" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594948" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594428" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -188,11 +188,11 @@
 		<region region-id="21" left="228" top="105" width="42.75" height="18.75" align-x="240" align-y="120" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594668" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594548" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -219,11 +219,11 @@
 			<math optimize="false" disable-calc="false">
 				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:provenance expr-id="1">
-						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594548" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</originRef>
-						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594468" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</parentRef>
 						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -250,11 +250,11 @@
 			<math optimize="false" disable-calc="false">
 				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:provenance expr-id="1">
-						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594468" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</originRef>
-						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594948" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</parentRef>
 						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -280,11 +280,11 @@
 		<region region-id="24" left="504" top="117" width="34.5" height="18.75" align-x="520.5" align-y="132" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594028" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594668" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -325,11 +325,11 @@
 		<region region-id="30" left="366" top="178.5" width="42.75" height="28.5" align-x="382.5" align-y="192" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594468" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594668" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -357,11 +357,11 @@
 			<math optimize="false" disable-calc="false">
 				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
 					<ml:provenance expr-id="1">
-						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594668" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</originRef>
-						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-							<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+						<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594468" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
 						</parentRef>
 						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -403,11 +403,11 @@
 		<region region-id="43" left="138" top="226.5" width="55.5" height="28.5" align-x="165.75" align-y="240" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594948" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594548" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -437,11 +437,11 @@
 		<region region-id="44" left="210" top="231" width="57" height="18" align-x="237.75" align-y="240" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594068" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594948" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
@@ -475,11 +475,11 @@
 		<region region-id="55" left="282" top="232.5" width="60" height="28.5" align-x="309.75" align-y="246" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
 			<math optimize="false" disable-calc="false">
 				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
-					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<originRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594108" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</originRef>
-					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="5" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
-						<hash>6691929a4e5521132e842f7b4aca04ef</hash>
+					<parentRef doc-id="D66C24E8-3F5E-46EC-992C-92D1C23D46E0" version-id="C369841D-D7CE-4C7D-B2C2-41F267523B9F" branch-id="00000000-0000-0000-0000-000000000000" revision-num="435594068" is-modified="false" region-id="0" href="C:\Users\student\Projects\sem3-math-systems-theory\Lab5\lab5_task1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
 					</parentRef>
 					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
 					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
