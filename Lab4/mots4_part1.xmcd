@@ -1,0 +1,1228 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?validation-md5-digest 311b2e57da46970bafe6b3541157034d?>
+<worksheet version="3.0.3" xmlns="http://schemas.mathsoft.com/worksheet30" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ws="http://schemas.mathsoft.com/worksheet30" xmlns:ml="http://schemas.mathsoft.com/math30" xmlns:u="http://schemas.mathsoft.com/units10" xmlns:p="http://schemas.mathsoft.com/provenance10">
+	<pointReleaseData/>
+	<metadata>
+		<generator>Mathcad Professional 14.1</generator>
+		<userData>
+			<title/>
+			<description/>
+			<author>user</author>
+			<company/>
+			<keywords/>
+			<revisedBy>cake</revisedBy>
+		</userData>
+		<identityInfo>
+			<revision>7</revision>
+			<documentID>231AF57D-E7AA-49BF-B763-33FFDC006D10</documentID>
+			<versionID>1BF2AE2A-28BE-49D1-AA60-1A321BA14B89</versionID>
+			<parentVersionID>00000000-0000-0000-0000-000000000000</parentVersionID>
+			<branchID>00000000-0000-0000-0000-000000000000</branchID>
+		</identityInfo>
+	</metadata>
+	<settings>
+		<presentation>
+			<textRendering>
+				<textStyles>
+					<textStyle name="Обычный">
+						<blockAttr margin-left="0" margin-right="0" text-indent="0" text-align="left" list-style-type="none" tabs="inherit"/>
+						<inlineAttr font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false" line-through="false" vertical-align="baseline"/>
+					</textStyle>
+				</textStyles>
+			</textRendering>
+			<mathRendering equation-color="#000">
+				<operators multiplication="dot" derivative="derivative" literal-subscript="small" definition="colon-equal" global-definition="triple-equal" local-definition="left-arrow" equality="bold-equal" symbolic-evaluation="right-arrow"/>
+				<mathStyles>
+					<mathStyle name="Переменные" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Константы" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 1" font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 2" font-family="Courier New" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 3" font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 4" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 5" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 6" font-family="Arial" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Пользовательский 7" font-family="Times New Roman" font-charset="0" font-size="10" font-weight="normal" font-style="normal" underline="false"/>
+					<mathStyle name="Шрифт математического текста" font-family="Times New Roman" font-charset="0" font-size="14" font-weight="normal" font-style="normal" underline="false"/>
+				</mathStyles>
+				<dimensionNames mass="масса" length="длина" time="время" current="сила тока" thermodynamic-temperature="температура" luminous-intensity="сила света" amount-of-substance="количество вещества" display="false"/>
+				<symbolics derivation-steps-style="vertical-insert" show-comments="false" evaluate-in-place="false"/>
+				<results numeric-only="true">
+					<general precision="3" show-trailing-zeros="false" radix="dec" complex-threshold="10" zero-threshold="15" imaginary-value="i" exponential-threshold="3"/>
+					<matrix display-style="auto" expand-nested-arrays="false"/>
+					<unit format-units="false" simplify-units="false" fractional-unit-exponent="false"/>
+				</results>
+			</mathRendering>
+			<pageModel show-page-frame="false" show-header-frame="false" show-footer-frame="false" header-footer-start-page="1" paper-code="1" orientation="portrait" print-single-page-width="false" page-width="612" page-height="792">
+				<margins left="72" right="72" top="72" bottom="72"/>
+				<header use-full-page-width="false"/>
+				<footer use-full-page-width="false"/>
+			</pageModel>
+			<colorModel background-color="#fff" default-highlight-color="#ffff80"/>
+			<language math="ru" UI="ru"/>
+		</presentation>
+		<calculation>
+			<builtInVariables array-origin="0" convergence-tolerance="0.001" constraint-tolerance="0.001" random-seed="1" prn-precision="4" prn-col-width="8"/>
+			<calculationBehavior automatic-recalculation="true" matrix-strict-singularity-check="false" optimize-expressions="false" exact-boolean="true" strings-use-origin="false" zero-over-zero="error">
+				<compatibility multiple-assignment="MC12" local-assignment="MC11"/>
+			</calculationBehavior>
+			<units>
+				<currentUnitSystem name="si" customized="false"/>
+			</units>
+		</calculation>
+		<editor view-annotations="false" view-regions="false">
+			<ruler is-visible="false" ruler-unit="in"/>
+			<grid granularity-x="6" granularity-y="6"/>
+		</editor>
+		<fileFormat image-type="image/png" image-quality="75" save-numeric-results="true" exclude-large-results="true" save-text-images="false" screen-dpi="96"/>
+		<miscellaneous>
+			<handbook handbook-region-tag-ub="179" can-delete-original-handbook-regions="true" can-delete-user-regions="true" can-print="true" can-copy="true" can-save="true" file-permission-mask="5"/>
+		</miscellaneous>
+	</settings>
+	<regions>
+		<region region-id="3" left="18" top="15" width="25.5" height="12.75" align-x="30.75" align-y="24" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">λ</ml:id>
+					<ml:real>5</ml:real>
+				</ml:define>
+			</math>
+			<rendering item-idref="1"/>
+		</region>
+		<region region-id="147" left="18" top="27" width="26.25" height="12.75" align-x="31.5" align-y="36" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">μ</ml:id>
+					<ml:real>2</ml:real>
+				</ml:define>
+			</math>
+			<rendering item-idref="2"/>
+		</region>
+		<region region-id="148" left="18" top="39" width="39" height="18" align-x="35.25" align-y="48" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define warning="WarnRedefinedBIUnit" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:apply>
+						<ml:indexer/>
+						<ml:id xml:space="preserve">C</ml:id>
+						<ml:real>1</ml:real>
+					</ml:apply>
+					<ml:real>250</ml:real>
+				</ml:define>
+			</math>
+			<rendering item-idref="3"/>
+		</region>
+		<region region-id="150" left="18" top="51" width="39" height="18" align-x="35.25" align-y="60" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:apply>
+						<ml:indexer/>
+						<ml:id xml:space="preserve">C</ml:id>
+						<ml:real>2</ml:real>
+					</ml:apply>
+					<ml:real>500</ml:real>
+				</ml:define>
+			</math>
+			<rendering item-idref="4"/>
+		</region>
+		<region region-id="151" left="24" top="86.25" width="62.25" height="27.75" align-x="39" align-y="102" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:id xml:space="preserve">ψ</ml:id>
+					<ml:eval placeholderMultiplicationStyle="default">
+						<ml:apply>
+							<ml:div/>
+							<ml:id xml:space="preserve">λ</ml:id>
+							<ml:id xml:space="preserve">μ</ml:id>
+						</ml:apply>
+						<result xmlns="http://schemas.mathsoft.com/math30">
+							<ml:real>2.5</ml:real>
+						</result>
+					</ml:eval>
+				</ml:define>
+			</math>
+			<rendering item-idref="5"/>
+		</region>
+		<region region-id="152" left="30" top="122.25" width="60" height="27.75" align-x="57.75" align-y="138" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="17798540" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172772" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">98c367c1381b057adbcbc35f1bd7ca03</contentHash>
+					<ml:define warning="WarnRedefinedUDScalar">
+						<ml:function>
+							<ml:id xml:space="preserve">ψ</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">S</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:div/>
+							<ml:id xml:space="preserve">λ</ml:id>
+							<ml:apply>
+								<ml:mult/>
+								<ml:id xml:space="preserve">S</ml:id>
+								<ml:id xml:space="preserve">μ</ml:id>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="6">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="58.5" height="26.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="103" left="24" top="165" width="59.25" height="12.75" align-x="49.5" align-y="174" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:apply>
+						<ml:id xml:space="preserve">ψ</ml:id>
+						<ml:real>4</ml:real>
+					</ml:apply>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.625</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="7"/>
+		</region>
+		<region region-id="104" left="108" top="165" width="50.25" height="12.75" align-x="133.5" align-y="174" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173212" is-modified="false" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="17798540" is-modified="false" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">648fa9b325ac7afc5ae5c600640f73d4</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">ψ</ml:id>
+							<ml:real>5</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.5</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="8">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="19.5" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="105" left="174" top="165" width="59.25" height="12.75" align-x="199.5" align-y="174" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="17798540" is-modified="false" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173212" is-modified="false" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">0a43c0dd6bd7149207b2a94a87840684</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">ψ</ml:id>
+							<ml:real>6</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.41666666666666669</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="9">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="19.5" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="153" left="24" top="200.25" width="190.5" height="58.5" align-x="53.25" align-y="216" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:define xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:function>
+						<ml:id xml:space="preserve">P0</ml:id>
+						<ml:boundVars>
+							<ml:id xml:space="preserve">S</ml:id>
+						</ml:boundVars>
+					</ml:function>
+					<ml:apply>
+						<ml:div/>
+						<ml:real>1</ml:real>
+						<ml:apply>
+							<ml:summation/>
+							<ml:lambda>
+								<ml:boundVars>
+									<ml:id xml:space="preserve">n</ml:id>
+								</ml:boundVars>
+								<ml:parens>
+									<ml:apply>
+										<ml:plus/>
+										<ml:parens>
+											<ml:apply>
+												<ml:div/>
+												<ml:apply>
+													<ml:mult style="auto-select"/>
+													<ml:apply>
+														<ml:pow/>
+														<ml:id xml:space="preserve">S</ml:id>
+														<ml:id xml:space="preserve">n</ml:id>
+													</ml:apply>
+													<ml:apply>
+														<ml:pow/>
+														<ml:apply>
+															<ml:id xml:space="preserve">ψ</ml:id>
+															<ml:id xml:space="preserve">S</ml:id>
+														</ml:apply>
+														<ml:id xml:space="preserve">n</ml:id>
+													</ml:apply>
+												</ml:apply>
+												<ml:apply>
+													<ml:factorial/>
+													<ml:id xml:space="preserve">n</ml:id>
+												</ml:apply>
+											</ml:apply>
+										</ml:parens>
+										<ml:apply>
+											<ml:div/>
+											<ml:parens>
+												<ml:apply>
+													<ml:mult style="auto-select"/>
+													<ml:apply>
+														<ml:pow/>
+														<ml:id xml:space="preserve">S</ml:id>
+														<ml:id xml:space="preserve">n</ml:id>
+													</ml:apply>
+													<ml:apply>
+														<ml:pow/>
+														<ml:apply>
+															<ml:id xml:space="preserve">ψ</ml:id>
+															<ml:id xml:space="preserve">S</ml:id>
+														</ml:apply>
+														<ml:id xml:space="preserve">n</ml:id>
+													</ml:apply>
+												</ml:apply>
+											</ml:parens>
+											<ml:apply>
+												<ml:mult style="auto-select"/>
+												<ml:apply>
+													<ml:factorial/>
+													<ml:id xml:space="preserve">S</ml:id>
+												</ml:apply>
+												<ml:parens>
+													<ml:apply>
+														<ml:minus/>
+														<ml:real>1</ml:real>
+														<ml:apply>
+															<ml:id xml:space="preserve">ψ</ml:id>
+															<ml:id xml:space="preserve">S</ml:id>
+														</ml:apply>
+													</ml:apply>
+												</ml:parens>
+											</ml:apply>
+										</ml:apply>
+									</ml:apply>
+								</ml:parens>
+							</ml:lambda>
+							<ml:bounds>
+								<ml:real>0</ml:real>
+								<ml:apply>
+									<ml:minus/>
+									<ml:id xml:space="preserve">S</ml:id>
+									<ml:real>1</ml:real>
+								</ml:apply>
+							</ml:bounds>
+						</ml:apply>
+					</ml:apply>
+				</ml:define>
+			</math>
+			<rendering item-idref="10"/>
+		</region>
+		<region region-id="154" left="24" top="267" width="60.75" height="12.75" align-x="51" align-y="276" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173012" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">8c5f8d36f6cc09119882e974ad55c8b7</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">P0</ml:id>
+							<ml:real>4</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.0829971181556196</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="11">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="21" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="155" left="96" top="267" width="60.75" height="12.75" align-x="123" align-y="276" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173012" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">2e4fd0cda58d3f1513bd0356d92733e9</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">P0</ml:id>
+							<ml:real>5</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.083817173789671268</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="12">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="21" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="156" left="174" top="267" width="60.75" height="12.75" align-x="201" align-y="276" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173012" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">cbe0fcf1e7d648ded9680ffd9f2570d5</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">P0</ml:id>
+							<ml:real>6</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.082942739270363081</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="13">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="21" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="157" left="48" top="320.25" width="135" height="39.75" align-x="73.5" align-y="342" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173012" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172452" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">a2835ffc5d49bf6275891ef636a97e66</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">γ</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">S</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:apply>
+								<ml:div/>
+								<ml:apply>
+									<ml:mult style="auto-select"/>
+									<ml:apply>
+										<ml:pow/>
+										<ml:id xml:space="preserve">S</ml:id>
+										<ml:id xml:space="preserve">S</ml:id>
+									</ml:apply>
+									<ml:apply>
+										<ml:pow/>
+										<ml:apply>
+											<ml:id xml:space="preserve">ψ</ml:id>
+											<ml:id xml:space="preserve">S</ml:id>
+										</ml:apply>
+										<ml:apply>
+											<ml:plus/>
+											<ml:id xml:space="preserve">S</ml:id>
+											<ml:real>1</ml:real>
+										</ml:apply>
+									</ml:apply>
+								</ml:apply>
+								<ml:apply>
+									<ml:mult/>
+									<ml:apply>
+										<ml:factorial/>
+										<ml:id xml:space="preserve">S</ml:id>
+									</ml:apply>
+									<ml:apply>
+										<ml:pow/>
+										<ml:parens>
+											<ml:apply>
+												<ml:minus/>
+												<ml:real>1</ml:real>
+												<ml:apply>
+													<ml:id xml:space="preserve">ψ</ml:id>
+													<ml:id xml:space="preserve">S</ml:id>
+												</ml:apply>
+											</ml:apply>
+										</ml:parens>
+										<ml:real>2</ml:real>
+									</ml:apply>
+								</ml:apply>
+							</ml:apply>
+							<ml:apply>
+								<ml:id xml:space="preserve">P0</ml:id>
+								<ml:id xml:space="preserve">S</ml:id>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="14">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="133.5" height="38.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="158" left="48" top="375" width="48" height="12.75" align-x="71.25" align-y="384" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172892" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">29e0e513e0fb91fea84ddddec8922c14</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">γ</ml:id>
+							<ml:real>4</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.60038424591738715</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="15">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="159" left="120" top="375" width="57" height="12.75" align-x="143.25" align-y="384" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172892" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">642086855a5c71a1b04c4f473c4e1d83</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">γ</ml:id>
+							<ml:real>5</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.13642118129829309</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="16">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="160" left="192" top="375" width="57" height="12.75" align-x="215.25" align-y="384" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172892" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">b2435b00db179bd62aa001af77a581d6</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">γ</ml:id>
+							<ml:real>6</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>0.03443825204877296</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="17">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="161" left="30" top="417" width="93" height="12.75" align-x="55.5" align-y="426" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172692" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172492" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">72e6cd4c0532bc6946c8d7489cdf294e</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">p</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">S</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:mult/>
+							<ml:parens>
+								<ml:apply>
+									<ml:minus/>
+									<ml:real>1</ml:real>
+									<ml:apply>
+										<ml:id xml:space="preserve">ψ</ml:id>
+										<ml:id xml:space="preserve">S</ml:id>
+									</ml:apply>
+								</ml:apply>
+							</ml:parens>
+							<ml:id xml:space="preserve">S</ml:id>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="18">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="91.5" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="162" left="30" top="453" width="48" height="12.75" align-x="53.25" align-y="462" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172492" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">1e7a008ddae65749f0dd1a0fb9f90b90</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">p</ml:id>
+							<ml:real>4</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>1.5</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="19">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="163" left="102" top="453" width="48" height="12.75" align-x="125.25" align-y="462" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172492" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">895c20f547d44fc17f6665b5a2da2211</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">p</ml:id>
+							<ml:real>5</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>2.5</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="20">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="164" left="168" top="453" width="48" height="12.75" align-x="191.25" align-y="462" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172492" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">358f4834e4c879c5799d1ad4a3d817f1</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">p</ml:id>
+							<ml:real>6</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>3.4999999999999996</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="21">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="17.25" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="174" left="36" top="519" width="123" height="18" align-x="62.25" align-y="528" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:provenance expr-id="1" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</originRef>
+					<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+						<hash/>
+					</parentRef>
+					<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+					<contentHash xmlns="http://schemas.mathsoft.com/provenance10">d30fd424d12af0b43f1bb0e30d2e57e6</contentHash>
+					<ml:define>
+						<ml:function>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:boundVars>
+								<ml:id xml:space="preserve">S</ml:id>
+							</ml:boundVars>
+						</ml:function>
+						<ml:apply>
+							<ml:plus/>
+							<ml:apply>
+								<ml:mult/>
+								<ml:apply>
+									<ml:indexer/>
+									<ml:id xml:space="preserve">C</ml:id>
+									<ml:real>1</ml:real>
+								</ml:apply>
+								<ml:apply>
+									<ml:id xml:space="preserve">γ</ml:id>
+									<ml:id xml:space="preserve">S</ml:id>
+								</ml:apply>
+							</ml:apply>
+							<ml:apply>
+								<ml:mult/>
+								<ml:apply>
+									<ml:indexer/>
+									<ml:id xml:space="preserve">C</ml:id>
+									<ml:real>2</ml:real>
+								</ml:apply>
+								<ml:apply>
+									<ml:id xml:space="preserve">p</ml:id>
+									<ml:id xml:space="preserve">S</ml:id>
+								</ml:apply>
+							</ml:apply>
+						</ml:apply>
+					</ml:define>
+				</ml:provenance>
+			</math>
+			<rendering item-idref="22">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="121.5" height="16.5" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="175" left="42" top="549" width="66.75" height="12.75" align-x="66" align-y="558" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172972" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">e3dcd66e476f1d11217ebf18fb59f904</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:real>4</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>900.09606147934676</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="23">
+				<element-image-map>
+					<box left="1.5" top="0.75" width="18" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="176" left="144" top="543" width="82.5" height="18.75" align-x="168" align-y="558" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172972" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">7b9c7874d9abef90ae0139d51c2365d3</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:real>5</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>1284.1052953245733</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="24">
+				<element-image-map>
+					<box left="1.5" top="6.75" width="18" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="177" left="264" top="543" width="82.5" height="18.75" align-x="288" align-y="558" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:provenance expr-id="1">
+						<originRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310172972" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</originRef>
+						<parentRef doc-id="7F4F8026-3DBB-48C1-BB1B-F915FEC0B358" version-id="E0D935F7-0E07-4C76-A0B7-7EC29A703ACD" branch-id="00000000-0000-0000-0000-000000000000" revision-num="310173292" is-modified="true" region-id="0" href="C:\Users\user\Desktop\учёба\МОТС\мартынов\4 лаба(5)Посл\4.1.xmcd" xmlns="http://schemas.mathsoft.com/provenance10">
+							<hash/>
+						</parentRef>
+						<comment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<originComment xmlns="http://schemas.mathsoft.com/provenance10"/>
+						<contentHash xmlns="http://schemas.mathsoft.com/provenance10">5ac18c4d6b11a5b2ed6391a2ce718f60</contentHash>
+						<ml:apply>
+							<ml:id xml:space="preserve">U</ml:id>
+							<ml:real>6</ml:real>
+						</ml:apply>
+					</ml:provenance>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>1758.6095630121931</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="25">
+				<element-image-map>
+					<box left="1.5" top="6.75" width="18" height="11.25" expr-idref="1" xmlns="http://schemas.mathsoft.com/worksheet30"/>
+				</element-image-map>
+			</rendering>
+		</region>
+		<region region-id="178" left="372" top="543" width="82.5" height="18.75" align-x="396" align-y="558" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<math optimize="false" disable-calc="false">
+				<ml:eval placeholderMultiplicationStyle="default" xmlns:ml="http://schemas.mathsoft.com/math30">
+					<ml:apply>
+						<ml:id xml:space="preserve">U</ml:id>
+						<ml:real>7</ml:real>
+					</ml:apply>
+					<result xmlns="http://schemas.mathsoft.com/math30">
+						<ml:real>2252.1560628171806</ml:real>
+					</result>
+				</ml:eval>
+			</math>
+			<rendering item-idref="26"/>
+		</region>
+		<region region-id="179" left="24" top="602.25" width="444" height="72" align-x="24" align-y="612" show-border="false" show-highlight="false" is-protected="true" z-order="0" background-color="inherit" tag="">
+			<text use-page-width="false" push-down="false" lock-width="true">
+				<p style="Обычный" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Вывод. Оптимальное число каналов обслуживания составляет Sопт=5. При данном количестве минимальные суммарные издержки равны U_min = 1017 руб./сут., средняя длина очереди заявок составляет 1,14, а среднее число простаивающих каналов 1,5.</p>
+				<p style="Обычный" margin-left="inherit" margin-right="inherit" text-indent="inherit" text-align="inherit" list-style-type="inherit" tabs="inherit">Дальнейшее увеличение числа каналов приводит к росту затрат из-за избыточного простоя оборудования, поэтому оптимальным вариантом является использование 5 каналов обслуживания.</p>
+			</text>
+		</region>
+	</regions>
+	<binaryContent>
+		<item item-id="1">iVBORw0KGgoAAAANSUhEUgAAACIAAAARCAYAAAC4qX7BAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADVSURBVEhL7ZQ7EoQgDEBzLg+U4RAe
+wYJb2FvQeQdahoobeIPshPUDgdnPuK4WvhkLAsIzCQJdBJCBs7hFJKuIc44AgNq2zVcchiEE
+iGcCYJ6REEKcsNam4UPwGkn7bVyUpuu6KDNNk5z6IVs2mtmmEGF4AQu95rkZGhn/Aq+pmWWq
+IlwaluG+eY8n3Sy1Fs9HlvxBokcYLkm62T8wWBFRStEwDKtQ3/dyiWBvRvh9IcISaRbGcYxj
+vk2HYTDvkeU/Im+LlNvY0awGi6zVTjiFW0RyGZEHwRBzuG8QmCsAAAAASUVORK5CYII=</item>
+		<item item-id="2">iVBORw0KGgoAAAANSUhEUgAAACMAAAARCAYAAABXaxX/AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADBSURBVEhL7ZPNCcUgDIAzVwYKHcIR
+esg03tyhV8kS3SCPCPL8aaHt68Me+kHQSMCPGEEfBLQHI3ll9hgoI8oICmCByjJQRpiSgOEJ
+FJBrmRhjmXb53xBWBKplrGWZZVmqfBuvBKDk2/OTmEzbmfMymfL9mzhi6kmR5S6ZX/BKyGrj
+c0hmXdeiaovrnfFEmis6mRBC2tuaZeZ5LstuQxi/8yYbMzNNU7rcwjmXIgv2XB/g9J2rLmIv
+M5JXZo+xtzd8AJJ8sm9Ur6cJAAAAAElFTkSuQmCC</item>
+		<item item-id="3">iVBORw0KGgoAAAANSUhEUgAAADQAAAAYCAYAAAC1Ft6mAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFUSURBVFhH7ZeJDcMgDEWZiwk6iefo
+CEzDMgzjylyxHUJpUqUk6pdQhI3Az+ZQDN5MRhuurj/Q7FoBBWfRGJMaeEQPSJ9zFNDZvLax
+6AL3eYQSlwGsIQWHlo0XQB7UYA9xgrOAgoMKEWOxDgsT9y0iyAwewYABRYPOSoI6C0goB5iW
+XqpjeYCU8Bpcrm7xpa3GqrNbafHDSSAgVqFqY1AxZrZQrKro6AkOiZ8H1UZoPchqLA6EnHgC
+4mMEUKT9KtAReYROLB4GgNIF0DhDwSGsjCPaX6EScFs0b/b3zlDyq1uukSka094K3xFlfYmx
+kUyxFdUtZ936HUpQpclMlTeqD7T/UpBrU8vB5uejWd3eOzQivW9nUwUyT8m21b8EEAXLAXr9
+uO0eHxf2NFWg0e/0QFuV2Ow/3l0Kv5UAioZ3/dmBtKEn/msxK9RHQFfQH2h23Q7oBf1MGG8t
+BNUNAAAAAElFTkSuQmCC</item>
+		<item item-id="4">iVBORw0KGgoAAAANSUhEUgAAADQAAAAYCAYAAAC1Ft6mAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE6SURBVFhH7ZUNDsMgCIU9lwfiPJyG
+y3gYFtQ6/Nlqtevc0pc0S19XyweChv9MpjR+XTfQ6qqAHFo2xoQLiJmA5ec6EcP2fQOcPu2Q
+rfcso1N/L/wMiKBYhMAvfCWQQ8gD9hLICOIBthhr/wnkjYJedGmFntWxOhBJbArCMdqY5Iaf
+gMJWU9UZVghqKglxG21QPja1oOwkedbyE5C/schlgcYVM5b6QV1dtJKYkGAJXFdMA5V+XqFT
+geZFMAEUBkCjhxwyVGaPZisk78cWaPTKbg+JqiknZU9V0wGe0Ws7IlDZL6ZZiqn2q3MoQNWB
+63H6vt8mhkI8JppVHDmHupWdBWtpDEhNoNU0BjQ8KD6vISDCV/3zfR0Gktlf9utKOgSUH2TE
+uOC26wbKx3ljfC6ibqBf0Q20uv4O6AFxMESxKz+0GwAAAABJRU5ErkJggg==</item>
+		<item item-id="5">iVBORw0KGgoAAAANSUhEUgAAAFMAAAAlCAYAAAA+ydXcAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHlSURBVGhD7ZlNzsIgEIY5Vw9EPIRH
+cMEt3Ltg5x3cmq68gTeYLy86FceiY8V8g+FJSNrSBPpkGH7qqFMNJx90ltNlVqTLrIgZmcfj
+kZxztF6vZVUzmJEJTqdTEno4HGRVE5iSCTabTRJ6Pp9llXnMyQSQCamtYVImhjmEIo+2hDmZ
+GN4QyaUlzPV2tVrRbrebpG63W/mKWUzJhMg8Gvf7fbrHLN8CZmTyOlPO4lKwZYq9bOUDljFS
+GDgvDxRGWc9E8lP+9hRltaBo7JdljsFPAqN35IZAcz7z9zQUjf2yzDvGQMNs1N2iclAaTcaQ
+rzg3cc5imXj+er98adg/9sg+kFmIzESSrROajPFuI1+KsEyeGHTkuUiUr5n+sM3oFaIQLHPR
+e0+ylEcjHzLkAr+9tXuQUCj1ieSfRWVG9EqZ083HMj+MkkUsb1Mj6ALaeP3ug8y5Yd7SLkTL
+GIZbjh8D+WdDXZUKhEwMd0Qh5EEmrnVR2dYElJZDd1F8XWteJ5v0HdGrI5wpJiKOzI6eorEu
+832Kxn4xT36boszO+5iSKU/W5b11TMnM8zT/umgJU73tMivSZVakJFOevlvFnEz89wH8/wfo
+dmH/jzmZOD/lbSzOUVFYsHXMyWwZU73vMivSZXYm/gBoRkwhKOX1yQAAAABJRU5ErkJg
+gg==</item>
+		<item item-id="6">iVBORw0KGgoAAAANSUhEUgAAAFAAAAAlCAYAAADV/m7fAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJASURBVGhD7ZlBksIgEEU5Vw6U8hAu
+5gAuuIV7F9l5B7dWVt7AGzD1mXSmaUAgKS0DeVUpJYBOvekGOiqzswolb+yUsQtcyS5wJU0K
+vN/vRilljsej7CqmSYHg8XhYibfbTXYV0axAcDqdrMTn8ym7smlaIIBAiFxK8wKRwpCIdXEJ
+TQtE6kIeXUtYNqsSDoeDuVwus8jz+SyHJGlWIOTxqLter7aN3bmEJgXSOVDuvlJqDtHReR80
+mF71Zpib/bSedEaPo9G9NiPGdHitk6iltEDIg6ipOWrTze3R6E4ZReJsHxNdEVFLKYFDr0zP
+jXiSKAInEJ3OhDqwlrAmUP7TukACcd+rGSHLS8sp6nhUOqA/1gcQ0eKfsgGsJTqJ862cBNKC
+yxl1F4kmkojLT1kvaoPwzxBXevLHsWZ41FFxzaXJUgcCu3gozdEkJabnLceT/YHLfq/8IxYL
+HLXpnXt/kcSDJjjPY4MRODciKSxP6MEUdnZhIHbp7BTeFo5ApDKiDcIgEO9l9FlCm4iNwMGJ
+HldWxZtICJ7CIYqjqeZjjH3z4wrLacsUjeKdEevBWoEMLii/jbRMiRHl3rsJlpPvYxa45vVr
+eFVOvgkVjqz89lfhLRXrIlA+pZZt4Ai0Nwrb30WqnCyDb6T06F/i39k8r8vJEhoVSITLyX/S
+5872BGaUkyXEBPIn2dUJTJWTJUAYfisB9JsJ4NVZdQJfl5NlYD6eh1JJi+eiuEiqHePM2HEI
+rXmS9IiG2QWuZBf4AX4BJ1nEg1FVf8QAAAAASUVORK5CYII=</item>
+		<item item-id="7">iVBORw0KGgoAAAANSUhEUgAAAE8AAAARCAYAAACcsPEBAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHrSURBVFhH7ZbdrYMwDIU9FwNFHaIj
+9CFbsEHm4BWxRDfwlfMDyYkTKPThVuKTKhXnzzmcmBDfnIYwcHOcW7wL3OJdoCkeUbMpw7Eh
+ww6jhtj4oGMzWF6g/SsslgciJhrYdhdY2A7SL+W0PddjZT+prd4X0lRoXzxZCBffNhUSTc/7
+iXxGtnZ3/ijGmox0N2vO8pIpe7l52xGaCu2Jt7kL4tayxTZnig1cppgvOKmePsSHnhqF8Jvr
+umMyvELzPPPj8fAD3+93aIjiSfz5fJajZFHtODrjN1ELKxtRXHqSxQ7Fy5D1qg1HYYy4C9xX
+9MF9xJNTzafgFXq9XuGBiMdxXP8LIiy6EJOPUbY2vsNKPD0WyGsQ/PQBfv18c5p4IUfDTqbA
+UpJwphoXG9RajnhVcrdN07T+TyRxE5i8x9milmCi6piT4Fwt8fp9+h8zJ8JjECgsdUU8X3zB
+OXkfbUxs+dh5R2oeng4Ury+OzNlrD1Tiacc2xRKYGKI5T4udB762moP8UU11trwZSP6b9pYN
+vtTmcS4pxJPjKy4TsUQ8+Y+u87QSjtRCffeD4dHueVjbxKHRxSlWn5A4PuvbM0ZO8z6SnNei
+FqjDt68q/4SmQnvi4VFo0r3E/jZNhbDO6ewV1mOf/F+lKd7NPn/XojzYhefdwgAAAABJRU5E
+rkJggg==</item>
+		<item item-id="8">iVBORw0KGgoAAAANSUhEUgAAAEMAAAARCAYAAACGjBGPAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGDSURBVFhH7ZbRjYMwDIYzVwaKGIIR
++sAWbJA5eEUswQY+2RAuduwEepxUqXxSJQgN/v3bSXDwcODkwDfzmJHxmJFhmuGc+SgjQnAB
+Irt3NNfReITgB1jYnJtYBvAUx8NgBpB66pgZt83AQFzIMoRSGIluC7lGFrvyflVPBTPjlhkx
+OAhMwW8VvFQQAzj+57/B3rfA4KUWpKLHgDKe5xm6rqOJ67puD3YzcLzvez4Lq2G1/96+XAAK
+rrXzNZbBM3OxMGbCqh4dyvj1em03zsE4jsc1gkbJLpFiSuReonVSYqvstq7FT59A8fPkqmYQ
+pR4NyjLvhmmajutEMishxWjEwIOfmXMW+a62GaUeDVby+8zAap8143pnnNszcko9GoUZ2jJJ
+Y4nmMomhSNxeJu8gThNr/0ooejSYGbhcsAsweTQDr2VXEJoArJZZ0Xs3UEL7ztjHKHxVj455
+fubLRONSpe8+Wv8JM+OWGdpHl0rlo+jTMDOW+4ROa2M6d6R9CqYZ38gPTYJ9B9zTIlAAAAAA
+SUVORK5CYII=</item>
+		<item item-id="9">iVBORw0KGgoAAAANSUhEUgAAAE8AAAARCAYAAACcsPEBAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVFhH7ZfdjcMgDMeZi4GsDtER
++uAtugFz5LViiW7gk/noYWNCmvShd8pPqpSaYps/NqGOTnbjtOFkO6d4BzjFO8BQPOeGQw2B
+wAEFYYuE3qX5EAKBR4pi/ENEJO84jiecBAjAuUhbRE9OGHktOe/60XM0Q4Xm4nEwnXhJoI2a
+FqkFPkoTe+a/iCxT8lmg1hiC8BFgxWdhqNBMvH43c8V5qwwCqF0+iPCX447cB0TCLler8loi
+Icw7Jin0eDzocrkkwZ7PZx4o4rH9er3KWbybuh1LBQCUsheJ8QJ1le5HL5w3crRp/LN+o3sf
+gogElj9FUuh2u+UvztH9fn89MyysrkIrcLYBV7/ZKtYCMr9nZPexJ6RYrVi2eJEQ83wrtrWG
+SkTYtNFJlbbalmV5PVequBWdvGXTC9LjR9C+dKxsxJcA74m3rWUZUVJHxVtrJWtOGXm78rac
+eRxf+9P52P4DgWnv6cSz2rbaKmbg1Kr1XOvfxNbu70e9bfX5q7Bim2tgyjm5BSEety9XGYvF
+4vGzrrrEKGGuiLLLMoHPvjAS1j3POGuZTrwmTy3glitKZXgfqZU3oktojU9fVb6EoUIz8azW
+NJldYv8wQ4X0OWfD7bgmjPX37f8wFO9kzg8AO1C2PQY6pQAAAABJRU5ErkJggg==</item>
+		<item item-id="10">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
+CnbXUdEn8AAAAABJRU5ErkJggg==</item>
+		<item item-id="11">iVBORw0KGgoAAAANSUhEUgAAAFEAAAARCAYAAACl10BaAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGiSURBVFhH7ZfrDcMgDISZi4GYx9Ow
+DMO44pEA5kxpwp+o+aRKrTHkuJhHDb/cxsjAy++8Jm7gNXEDxcTAZA0b038shZoZiG2KW27D
+Gc/OOPYy6gy7FPTsLPHQbQdTXQUlJ5CFc63xyZgNXSXGSZ+DeZcGOk04BkyCWsOatpYiPPdH
+/XYw0/UtR8brd1cmk8w8J6Cjm3hUZxwkGlrdSPHjZ622Hk/EJNu6cTYw0fU1RzO0xbt+NSro
+JpZKir/lGznzYg5apt4loaPBcRJA7EVUXUs5fZHIfqmd5BvBDCZ2+2J5eBTSPuQQIgVm6sNH
+E3Esg/flVodE07WeEysQjV/i8lxQGExEnTQhMp4b6aw0ZBjscxE5FtI/ywnkmEJ5eWBF5QMG
+7bM9SyZq+4oUmFPHSmpzUJ/S8nMlarqWcrqtSOmr3DokaybKk6w8HC/nCqpEFLsO1rWUMxws
+QNfiQYjviagjumupwjOjYXsPloSma7heiZyjCMRqaWPQB8DtfyyjURMW3+zTuG2ieseSqJfh
+57PBxEhcpjOD1jbop7LJxP/mA0bdfnViN0eoAAAAAElFTkSuQmCC</item>
+		<item item-id="12">iVBORw0KGgoAAAANSUhEUgAAAFEAAAARCAYAAACl10BaAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGUSURBVFhH7ZbbsYUgDEWpi4KoJ9XQ
+jMXkDhiUvBCvfJw5xzXjh5kQt5vwCPjymCADL/d5TVzAa+ICyMQNIQYMgT8RtjNzA4w1HrEP
+72RMIWFm761OiWdMEVANW8FQF+HkbBDtfyVyCpjOn3JhnVgGHcVyqsX3IsUUElAFScOkuKR/
+SI1bwUjXVY6Mi0kg45+Z2LqzVCmGHtX2eHvVs3V2oZpdVmcBA12XOZ6hbRgAgvo3G99Emony
+Xtu+q3bklRxvmXbjuyBCHCy7m7i6pnJ4k7BxOVXzdIPYKBPZvkgVipD+I02IFKiRe+VImL0v
+9zoknq75HFo1rP6GANSfrlaOMlGKKHhCZNwiJ27izJhZZC1L/yhn37tp8tqKynCslKUmevuK
+FKgpubMm3u9ET9dUDtuKzrhajWpL0syZKE8y+vjlcpZ7zY3ZncPWNZWjDhata1arfU+0Rlp3
+LUs4XY3sOmsPloqnqzfFymlNMOi2myb+n9kPVVZfcT6ExyZadywTtny+iwUmFvQBwtFXnW9i
+kYm/zR9aEoCshQwVfAAAAABJRU5ErkJggg==</item>
+		<item item-id="13">iVBORw0KGgoAAAANSUhEUgAAAFEAAAARCAYAAACl10BaAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGqSURBVFhH7VfRscQgCLQuC6Ieq7EZ
+i+FGg1EQjLn4c+9lZzJzQcB1Rcw5fPEYThpe3Mcr4ga8Im4AiZgweIfO8ceH1DxTQF/sHnvz
+gYjgACOztZwQI4IPOITtwJQXwfBJwatrbfZJzg6sEiN0ySKQAOUFoSYshHrBujFmc+iO4AND
+3A7MeF35SHv7DbSYIma/BgO2iLWScpIs6JnssNfXHMPnOcZZFVewPBsw4XXpYwnaI4K+DgFb
+RDoC+V3uyOmXfeQxJXIA1BbYqvIiFLJfwuS15MOLRMaV8SB3RMcgIuuLNHkm0k9SiUiC1dcB
+YDx3m1fHWLkVel8eN6LB4rXuo7Sd3i7vBQODiFqQRUTaZ77W+BPIXHKuK58UAEOizZMnqhaE
+2mc5lkS0+ookWEbN49PGZQyN3K5Ei9eSD2tFRqz61TFiTUR5k9HkUrCC/qZTGrZ9nL+BzmvJ
+Z7hYFF6LF6H+nagFUn9j304Wcfo8yg9PtfdiKbB49XNrPrUIRO/rbaoOCh7/Y7lVWYs7+2t4
+LKJ2ZFWw4/O3sEHEjHxMZwKtNehfxSYR/zc+QcJu3ZKrte0AAAAASUVORK5CYII=</item>
+		<item item-id="14">iVBORw0KGgoAAAANSUhEUgAAALQAAAA1CAYAAADoIcFPAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAATeSURBVHhe7ZxBcqwgEEA91xzIyiFy
+hCy8RfZZuMsdsk15idyAX82IA90NDeofB+hXNfUnqF8CL9g26GAUpSEGXKAoNaNCK02hQitN
+oUIzzONghmEwt2kx8zSZBe/wZI7UB46F43pBhcbMoxlud2mW6bZ9v4wD9bH7r38IvaBCY0Cg
+cX78WDgino5Yn8VMIy57AFKr0F0zm3EYAomuRaqPCu2jQrOsEg038xoupOqjQvuo0AnuMSgn
+0TU86rOY6Xa/USQfNJKr0L0zj8Z3ArIE0av9MxDroyO0jwqN8bIKVpYbFujJiPVRoX36FRpE
+2eJST4p5MtM8mVvkEo6BfWQgBh7N9j+x557NyKXkxPrEhXZpu55Sdzm90R4LCOJi4zUe5WTK
+QBYaZPbi8NS57TZPfKUYqTfahIgTH+UkJKFJzCudG+WdlTLSvdEsLktQlsH4/f01b29vVuK/
+vz9b5oSG8vf39/AAkJeM/NK5YXtsmyLRqdCAn/rKu8x/fHzYf+GYz8/P7TsAsuPR2saw7Gib
+PjcZ1ZVsOhba4SYtqFgYf1T++fnZvjuc8A45w8CfWz5OidGn0MtkxkAYLh0W55DQGedmj1Oy
+6FboR6YBQJkIgVjI4cocbMiRcW4NOfbTrdDjNAfTxyUCQegBozEIDMfCdzw6W7ibQvHcelN4
+hB1CH5gkaBB8I4gpHm2bSdvx602CUMperWIZn32epXuDoJMEGElo0mYpGmyz4ImZVcr736vX
+LuT33u+Z1BsBZLQhFelvkgDHzTzQCZKoaERqhPARsFVGcCJwI7wxPuLZJrTLo8LHnyDYOoyL
+Bw9PEtzTVo073zWB0GuIAT/jG+Ztv4OebUKDyF9fXzYdBUI7qd2/uAIPzpgk4OMt+5EPVl4Y
+94Av7k+cmnRCH/VsE/r7+zvYAUZmGLXd3TuuAOX5kwREfv38l08c+QobhhwPsBe+0Nz+D9Ke
+pWprfxk3gcCe6LRJAh2hWyUmdCyGZn0p8CwpNCy4cdO97KVAJwkUgajQOMvhv6oBC1PgWVLo
+YLKAC9YPTxLIlyylVtBVl+tkLg990LOk0Dh+Kh5tO0jbKedzxLMiobmhPgrJHSpKLvs9w8YG
+QAxNgeFdErXNSYL2SafGnss+z5JCK32xTOM2Ktr8MY5lK0CFVngqDRlVaCUCvZzXgAqt8JDJ
+jDpQoRUW+treOlChFQLM1hXlgV8IFVoJCNdSzGaqLOxoQ2j28Ry3KTLtWgS9QWLXHJwIndTi
+QPVi24E+pmSPI2VrWwWLwzInN16InFZ7bVKP55wiNJ21sjLH1iechCw0qleqHbgUHFfWAFKr
+vT6kY+gIza/2yiO2ruDqEZrUS2gHdl0NV1Y56VarAjddy18e2fW1uXArv7ZN5wl93TvzuLK6
+aUBoILEGAb0Bv4SUtKltpVz5zjyurGYaEdrBPJ6TFDq9Hjs1uselAtBaYP/DHHPlO/O4spqp
+X2gyo4Uez1lmM+/sr1Rnp4XexyGhpXaIHMeV1UwTQkuP5+wlJW1q215iIQd+9wd77ox24MIL
+rqxmmhA69XjOobQde/O1ZgcSIcRenv/OPK6sbuoX+j9z1QjmhxwcxfXiUnRcWeWkW01hL93P
+QBK6qF4kRx0pawCp1RRLzuNA54LjZp6cetFpe76sDVRopSn+ATLeEXhAHxkzAAAAAElFTkSu
+QmCC</item>
+		<item item-id="15">iVBORw0KGgoAAAANSUhEUgAAAEAAAAARCAYAAABtu6qMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGQSURBVFhH7ZZNzoQgDIY5FwciHsIj
+uOAW7l2w8w5ujZfwBp20IKOlMOj4JZP4PclktEB/Xiqq4OEobnga/wJww9O4IIADoww4bjUK
+DBkdGG1hYeO3sFjQSoFSGmwxwAJW47wtpzwnBcDiheAhsRiM7lORvmMXu+gf5ylQnyoPnBLg
+vcvMbi1YPuZMdRJVHPz5HU7de7tOdihPFGCeZ2oZ/LVtGyf0fe8vUHWptZ2hRFJxMBmhWy6y
+WH0QFOMlhYbOMMbXUbMBUQBcMAwDTNNEAmwibP88Ac8C1npbKoBs87yf0eQnL6D4+4IlAXyO
+Bhy64I9lhijAOI6HAdx57Iqu6+ieJ0A4G3dYKlZccxHuKyfApzmc4hmAO4IdgXDnCAbgO7if
+I60JI6c7oOYM4F36tQBN08C6rnTNnXOkDpBs12FvAek8orbfzp3MG4tRFGBrfyIXNJAWe+8h
+SEjfAfxZx04J3VQjflEAdLInLbLA3a/BP+KUALVtVf5Q+S14hQfwDEjB1i4VJ38q/ypFAZ7A
+CzUDvXdjcL9AAAAAAElFTkSuQmCC</item>
+		<item item-id="16">iVBORw0KGgoAAAANSUhEUgAAAEwAAAARCAYAAAB3h0oCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVFhH7ZbLkYQgEIaJi4AogzAE
+D2Th3QM3c/BqkcRk0FPNQ6EbGJn1sLvlV2WND/rBT9ODgIcuBH3x0OYRrJNHsE6+EMyAEgpM
+9ixAuAvfG1BSg81sbsJqkC6OBN0IYLUEoc4Mj3dVWwta+jkQM0anYChOHtBqxRNwE0tFvYMk
+dsP/IUw6c6tBhSS5mGHBPykV6BLMKLoCZ3VJqppRl5O4RObPV0TNPRclwagkV++H5d7gEGzf
+91CyAsZxPAbM8+xvcFVrWy1slTwwJlMq/++gIuDi1SZKxyZfQOu88rBSlQotpWiTcwiGBsuy
+wLZtTrAoWvytJxGhva1UkZGzZ7CrbODipwL1C8Z3gx+nwODQsOjMjHAItq5r9gErC6tumib3
+TBMuYTB48nzF5irUV79gHt/jfJ49PiPNHoargRWHUOccrJqrgvVX2G09LNkJdNyPBRuGAV6v
+l7unzhlZM42v6pPqh/xL1vrpp1xT4d02jH2WnwBKNAWL29FRShKDVyvj3qbvKJ3DaO8p5OS3
+YSXPZDz9VKIpGDpJ6aqYu48Vv4Quwa6Wbetg+dehimRgD+Pw5p7Djxf/iaZgD5w3SOWe7r6g
+I6YAAAAASUVORK5CYII=</item>
+		<item item-id="17">iVBORw0KGgoAAAANSUhEUgAAAEwAAAARCAYAAAB3h0oCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHBSURBVFhH7ZfNzcMgDIY9FwOhDNER
+emCL3nPg1h16rbJEN/AnE/LDiyHQ9tJPeaSqqeNg89pASnzSBaHhpM4pWCenYJ28IZhnS5Z9
+YpvYGWIiYus9W+N4Su5/icmxIYlj2JUCFHwmZ0J+aF/wVnJHa06nYCIWBhQbMe2jhaRR1E/Z
+xS6OX/CZHNuYdBAOlYkio1mjS7C8CnNnGb1keWKfkIw3x82Gb/TBfL1z7LK56ayCPZ/P2LLE
+l8tldbjdbvOFVAGXWqyitfNzqUCSMHbj+2BnSPFw4sc+EzsHqngbhMqbQWcVTCY8jiM/Ho8g
+2CLa8o3JbDbLXsxKW5eT2Pa87KM/EGLtJ5+LceQTtw7a2zYBy7mmrILd7/fkhnSWdN31eg2/
+MRnNhpPA+5+AY2GsHh9a9jbv1hXQLZiGVEM6TsBkFlttCWjPxDvdHda6Px367E55yRfj6/lu
+VAUbhoFfr1e4RnGikc16auYnaGvV2oATEPfTVp/CYdSaa1WwZTkGagnE6qQBv7vpB7R3LNw7
+FZ95GdY7+CuCSYA9rYMGCpX8dboE05adSvHF8vdBRRJkD8uRpVYTQ/vr9H+oCnaS8wf95Ig3
+eczhuQAAAABJRU5ErkJggg==</item>
+		<item item-id="18">iVBORw0KGgoAAAANSUhEUgAAAHwAAAARCAYAAAAfdMg6AAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAI6SURBVGhD7ZfdrYMwDIUzFwOhDtER
++sAW3YA5+lqxRDfwlUNC/k4SHNJbqeWTKsAh8cF2XFB08lOo2HDy3ZwJ/zHOhP8YDQmfaVQj
+zdvlSEopUmqgaVloGida+J6Bj/9BpIeIlmkgNfqWvvDz1mmNE7I1AnzuUe7BD8GTzeUy0bBd
+LzQNipQVq8fCRPQn0mOTzQ/50YQfjBOyScn4rCkPmEdFQRwTYbZyDVxhbwx8osfw6R2e6GqJ
+E7JJyPh0ym1FzHzkNgBEJ63GVE60yxw8nhtjeCfgpFWBeuxQv4Q/n0+6XC46Hq/XS9tswtl+
+vV7DCVBXS5yQTQL2aRK+Bl63QiN2bY2uQvJBtAvzL21DSbVD/DWiX2ZyXk95TMrtdtNH1nK/
+37dzhosh3u153/I4IZuM1Ge6w12fCXYfP8hQLDdbNOkLVHleG6V180FnZMXl7+rH47GdW2xB
+WEq6VvbHCdkcku7ofFYS7q6h82WiMbCtwfRFwHkJsiQwpXXLCW/jUMIb44Rsu8n4jBLuieCX
+Bu+/CAaxUiTacrgtYaAeQ2msFU4yaunWZoG+G+OEbLvJ+EwS7nYX+FSIX0Z0Fc3B7gwF1l48
+JG0pAulhtm/PfHdogVs772ZOMK/N5/Hu1iBdTXFCNgEZn4WWniKuuKOfFhXEejrht3SEWBeK
+E7J1QJRw1Iqy6PXSt9G+CPR0pJZwkS4UJ2TrRPpZVnXEraZ2D69Xu6cXe/T0Jf7fxuzRheKE
+bP2olerJl/EHVblK4oxvOKsAAAAASUVORK5CYII=</item>
+		<item item-id="19">iVBORw0KGgoAAAANSUhEUgAAAEAAAAARCAYAAABtu6qMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFNSURBVFhH7ZZREoQgCIY9lwfiPJzG
+y3gYdlBLA9KsbWdn22+mh1ADflBz9HCcNDyNvwDS8DROCBAIHFCQVnAEyRgIPFIU4+8ioieX
+He3A8Tly6dFxSiYF4I97QpldRPJuEWB5HzufJSXPiXUEiAg6vg5TAtQqCzsioRwL0A30LP0O
+qNX3B1WoAqSqecKQq8kf2fjhcau1A6R5WpxI6I1uuUhfgELpyCMiFAGafVOSzO1W29h2HAkx
+27QAti3D4iz7VDz2ghU7Dgv7rJLoDlhFy6IsvtixUjTgOt9K1lxzkeMCcEyXBajvVjKctKxg
+O8daU0Y+0AHsY1qApop8iDV7fuTY6gDLdpVRHCsBdsTfogSo1RDq7R2CBZ3sDYcgF0V2Sls4
+a3xAZwtodJIdbroG382UAPJc2OWmH6E70NfgMPDR4XLs+vkWpv4Ef5EX4S2+lig9TDoAAAAA
+SUVORK5CYII=</item>
+		<item item-id="20">iVBORw0KGgoAAAANSUhEUgAAAEAAAAARCAYAAABtu6qMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFJSURBVFhH7ZYNDsMgCIU9lwfiPJ7G
+y3gYFlrbCoI/nUuWdV/SLHYTnk/EOXw4Tr54Gn8D5IunccOAiOAAIxs7dNtD7yOCD5jYnBUk
+DP7I4zGYCaSeNpMGUHCePAWoxaSAfiD5DGWeCA6dYbKqp8GUAZQY2Kout73MGgEd//E6TIMb
+egwuA7agHkOkzz0I00/fG67vc2VSKtlWqb5BSwuh6tHJBhTnJgdOwbMztI2bOyp7g1YxB+V5
+Fo8+gRNhYHG1Ho26As64uymHHjKglzQCTzgyZ57xJiv1aHQMuMb9xdCujhpwvwJGFrVT69EQ
+BhQlS02scLp7BJSytI/APUjDGS8FBNXcjKJHozLg2g3hntZ4yCRz59Y2we3qY/py7HLjmnp0
+GkegZmpHP3kNLmTKANkXTMx7+vuor8Gu8F5zGbt+voWpf4K/yAtyCLt5pE/98gAAAABJRU5E
+rkJggg==</item>
+		<item item-id="21">iVBORw0KGgoAAAANSUhEUgAAAEAAAAARCAYAAABtu6qMAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFnSURBVFhH7ZaLrcMwCEU9lwdiHqbx
+Mh6GJxJSE8C13aZS1bwjVVXI5+ILJkl0c5IN3I1/A2zgbrxgQCFIQOUUq4Q5UUqJoBSCjFRP
+56+hYt40UsqEXQHOb88luTw9iwbww624CIKSqkh5QnyJigQivBmh9RQV4Yk5niUDCnCFdWSv
+fI4UC3STfJsCsaaqfnze0wzYqpYJC/8f7ayu5PO2taXSANJy5xsIs+2WK6iEODB2y2vOBDFA
+7RtZ5L7fWhtHbbfHgAqHRVRf4jvmoM0M94tvEFYqHM0qj++Ax3N3sSMfXqwVtTFesD6256/C
+FqdH4eLYoGFgQDuOFmO7Yt6AVzvgYKa6rDG6xhmgWpaHmNrzdrESVKb5N0R/C7zJzIDtDsoz
+zoBWDeNeNAQZTkbu8W+I64Zg+waIXrmirXIZGiQ82QKepYrOVOkLWDIgavOQT3wIfQj/Ghwm
+PhouMwPqe1j6EvxF/gBSq6oy+rz/KgAAAABJRU5ErkJggg==</item>
+		<item item-id="22">iVBORw0KGgoAAAANSUhEUgAAAKQAAAAYCAYAAAB0vVZPAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALGSURBVGhD7ZjBsYMgEIaty4KYFJES
+cqCL3HPglh5yzdBEOuDNIiCwq6CI0Ty+mUwiKuz++V2QTjUaB6KLGxqNb9IM2TgUzZCNQ2EM
+KRTrOtWZT8+lOe2191zZ1qGdKeEOmbm3V1xKxRlcKxQL7qmH5L2LvWNCxwNf+/N9Xc6uhVch
+peJ9RwQvFAsaYSDo1BxKrnp3PPThzKvPeUFVQDBIEieO86jN93X5BS0yDCkV52MjJB1cg8S1
+7jeAKLjTbQgS9fhCVainS3TfFD+ixTJDQsdoujGOp8TQwPmpc8CwLMDjphmmp+0rTcz7/XbT
+4PV6de33+334UUUXS54h99LCGV/A96AJMl+BFosMqZPGF3gDRlOGAT0xJH4f0WfiZj1FoeS3
+B2J4PB7q9XppQ1pT2u/qumQYch8t8DtF/CCUarHYkOMLD4UNOBwwfd86dPKb/AnzVfr5fAbH
+UBmhat5uN32czm+pLjMP50S+e2mBlwbh9dM5Wea1CLZ9wKW4s/GlhhxMcsWCNmxs8j7EzJ8w
+pY5etBPTAIppeyAuqJgAmR+KoUCXjAq5mxakIcdjMicUw7QWgSHj8gv40wpZjhMB6pasqWkd
+6M2S2EqgH7QyLpeL+nw++nddXTINmdRifsrMRuflxQ0Pgqd3qRZoY3xIavwEfyS1YNXuF0F1
+C+NJLd4TU0QGYcx4KkB5bICdrjVVdLHkGxKY0kJy5sYqWm8aQ1JjuPNx3wu0QIZMkfdUe2Rv
+b9SDnEYKAVF9TqUL2oZZAKp2mBItFhuSKreTlCS+IXsY8ly6QKwrx88wZIkWsaqZQIlNJVSQ
+9MbUMCSsITEn0QW9ZORi35CJqRqxTouVhjwXNQx5ZgRfuX7cgWbIfwZosWh9tzPNkP+IUAeh
++AE1+XlD2m2fGls/ZyLeziM30Q/AzxuycS6aIRuHohmycSiaIRuH4g9Dqu4dSvEk7QAAAABJ
+RU5ErkJggg==</item>
+		<item item-id="23">iVBORw0KGgoAAAANSUhEUgAAAFkAAAARCAYAAAC2AACuAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHDSURBVFhH7ZfZsYUgDIapi4JSD9XQ
+jMXkDKshC4p6z8yd4zfjg0kg+BMWHb78OY4bXp7nFfkLvCJ/gSpyRHAOXX182Kqb2H3AZi12
+wNjfqxUcQjZGhCH+Obbg+zhLru5An+0e+/BndooRY+YqXgze8o2QSi6NZIOIMBiTwMqA60B7
+aH6XE3GL1GebvKF/MqZTdooRY+ZqbRw6KZbKCZE3DIF036t1JIaAgfsinB7IGVJl7ausjCW/
+D3nId1h2ihFj5qox1HfEmsh0dikRcjs5AalPpeovkpcvSdA+fNVOsWIse6tqgLqNSsEESyLz
+xNwvRdZthX1PE4/eoFQdWbZUEK3qLDvFjJnkcgAYk4NvkQbLIvNBYgy9UjVB1TY3SDn2CSmr
+hOd4ROTFXDOGK5zeYD/4eILsHQZSHhqjtame9Uqm0L3U2FdNO2Uxhq9mXbORQeTcATuBaXXy
+BBytkjXbbdhSFjeEfm5YdspBDM+Vt4h2zhg3LYb4GeGVOcySNgiCFPTZg698ML+zV+r+yO+6
+qp3vpVrMLFfzndiPE0LkI6SQEx6+wv1XlkU+u0TkBf53uSByIm0DMwH13+5f5aLILyt8AJ8P
+WyyOaX9pAAAAAElFTkSuQmCC</item>
+		<item item-id="24">iVBORw0KGgoAAAANSUhEUgAAAG4AAAAZCAYAAADQfBuCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAI8SURBVGhD7ZjrrcMgDIWZi4GYh2lY
+hmFcmZIAtgmENPcmkj+pP5oHHHwMmBhQXomhF5R3oMa9FDXupahxDyF6C8YYMMaCj/QuR417
+AtGDy24lA12gTzDUuKcRHNiJKafGPYoI3o9nG6LGPYXowaY9zuiMeyNpj7MeRtapcY8jgFPj
+Xsi54iSAy+tru8ZW15sswOsOyjZav4/X57JmleOSOYK3m5b2TFTOSvI+EpyBbrMLiDr3vaxo
+q3Wx5ztUM+47YP5eANdcRJNoQBw/NCaBtbm/YR8kF5qotaARJeEq3UkbOejmgHaaPY2sk2pY
+j8+EcW2JyrOyzDaWxcF1A3wFMZMl6uA0geLJF7wHz8Z2DaaziUcv3nOcMw4H31sCc8a25mGb
+c59wzsAC0qPRm5dQfI/uI8GlcfOk3IjgHZkd+LVDfniH6qT/sT+W7JOcMo52zKF73yAY+15E
+fvILO2MdGWrQtjo075bx9bUiuG9Xs7eXwBVUJ/6v9fypcaOOAsnMmXfOQgMiwwuk7/6XE2a7
+F3yzJx42G7FNC9aNTUOoThqLHxnXa6gUJ7RjDgZl1rh7ZxxNIGnZxCZSAUP6l/VWxk3MNoTp
+vGePyx0dLHVMCIUtTRNZvMBIB94v8clf3llxwnUda72+VLKqcqKNHuwATjOwMULqDLOoO1Nu
+KE6k/qpSnurvnZdogiF94xaKE0knkrXSM+ZZmHEj+oMTuOk4oCwYJ52BRC4eMJVjFoxDeBHS
+wo8Fym9ZNE75bz6cKZlTr6L2FAAAAABJRU5ErkJggg==</item>
+		<item item-id="25">iVBORw0KGgoAAAANSUhEUgAAAG4AAAAZCAYAAADQfBuCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJFSURBVGhD7ZjtrcUgCIady4GYx2lc
+xmG4obaKgP2wPblt4pOcH8daQV5BrcPJJ3GyYfINpnAfZQr3UaZwLyEFj845dM5jSPKpZgr3
+BlJAWNVaBIQoeyimcG8jAvoTKTeFexUJQzjONmIK9xZSQL/scW5m3BdZ9jgf8Ei6KdzriAhT
+uA9y7XASEdb62tZY1t6sAmoHbLfRhMHnvhDPrZpR9o/M7VyyP9az6n+9Q/G+9zH9LHtZva9x
++6p/B5ZxOfD6vYjQNNLk5SVxDQjvtzgoxb1PmaR2NBNjYzMCFwj05Zb83BbZgz7bfrLY3bR1
+Qrj2iBpB9snvmekdoR/gG5gr2SRhgC3za7ZxX2ks/p/mZ85lAOVnE49evM9xTTi+OsvjvHIA
+rFSnMWV23kcFpAf7IsHbqFRt4sixbOFoAYjsoLEPfJBjy/+2rXNcEk4arm1AFaoEpV1k1phE
+3RPVz36hYPlhYZbGBbZHUxawktUPJu3baz9rARtIP5/M7svCSUOyTTojnz+BDIgNL5MavveR
+z3Xh7FSIROJ59DvjcqSfMhYyVldorgP2QPVwIg1vbXvpb72zPvlxxslDFYdsGweDoz15E+5E
+thHKz9/scashcdLhpU45khvRl1WqT5z9UjmO6YckQt+udVcSJVNzv1SqU+WJMXqoC3hbNkQG
+9owtk87922D94HDCbJWgmHurEMF6j7db8yoMHE569ox73AhKuCMuZdBR6ZkMc1k4qxya3Lxg
+TvYZEI7obO4F65PY5EkGhZv8N3/uUZ7X3+5m1gAAAABJRU5ErkJggg==</item>
+		<item item-id="26">iVBORw0KGgoAAAANSUhEUgAAAG4AAAAZCAYAAADQfBuCAAAAAXNSR0IArs4c6QAAAARnQU1B
+AACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAItSURBVGhD7ZhZkoQgDIY5FwfiPJyG
+y3CYTEVBQ0JYbHtGa/iq+kEMsvxkoQ0sXonhDYt3sIR7KUu4l7KEewjRWzDGgDEWfORvJUu4
+JxA9uKTWJqAL3EKwhHsawYEdcLkl3KOI4H3f25Al3FOIHuyW48zyuDey5TjroSfdEu5xBHBL
+uBcyV5wEcCm+ljGWtBenANsd7Gm07Is/F8ZOzTwRvM3jaPedlg2da55/y/4zqqX9kcvOsc47
+nJH2CsTj9gXIfgFc0YiLJwsMIW1AenRpQ7YJ5s25h+jdMW5w/DD1bei7TMv+Ew4xtL37cH8G
+hCtLVFyctMlE8I4sPLjhEzTNyMILm9Pb1FA08s0JhMcV+6Ht9xhzwuHCWieS/AOQGsDbe8PP
+QW8uSM0mhaqqeDX7/QX4HEmOJs8ikYQLx5/RCarzGGBKOD4wpxaKdA+luYX96h1KRpK4akNz
+NG3W7BHM2yQNVAUu4fuFz/T7vyqcPhALk7m12ecqI8VP2+bIxWdL034joo0FW1lnjV8STvvQ
+WZzwgUt4EbOj97nucXLTJW0bHLt837ZPZOF6Aie4cF/KcWkgFkJoqBMToQRXnYQeKq+BczjX
+znNqbu7YsJDYtd/4PFSKqnLgGxriAr6VxOT0F97SGKx+Yu8tTvjcjrtQKjhwj1QbPO0Vj1bt
+Cy4UJ8p4ea71ccYRwvWY8qBvXgf+OdPCiQu4xs13okXJBeEQmdxLlHJ7cRsXhVv8NT9IcLL2
+IfCJEwAAAABJRU5ErkJggg==</item>
+	</binaryContent>
+</worksheet>
